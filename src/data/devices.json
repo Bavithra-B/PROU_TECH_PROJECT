@@ -1,0 +1,50 @@
+[
+  {
+    "deviceId": "D-21",
+    "trackId": "TR-101",
+    "battery": 78,
+    "gps": "active",
+    "sensorStatus": "working",
+    "lastSync": "2025-11-17T12:25:00"
+  },
+  {
+    "deviceId": "D-22",
+    "trackId": "TR-102",
+    "battery": 92,
+    "gps": "active",
+    "sensorStatus": "working",
+    "lastSync": "2025-11-17T12:30:00"
+  },
+  {
+    "deviceId": "D-23",
+    "trackId": "TR-103",
+    "battery": 45,
+    "gps": "active",
+    "sensorStatus": "working",
+    "lastSync": "2025-11-17T12:26:00"
+  },
+  {
+    "deviceId": "D-24",
+    "trackId": "TR-104",
+    "battery": 88,
+    "gps": "active",
+    "sensorStatus": "working",
+    "lastSync": "2025-11-17T12:33:00"
+  },
+  {
+    "deviceId": "D-25",
+    "trackId": "TR-105",
+    "battery": 67,
+    "gps": "active",
+    "sensorStatus": "working",
+    "lastSync": "2025-11-17T12:29:00"
+  },
+  {
+    "deviceId": "D-26",
+    "trackId": "TR-106",
+    "battery": 23,
+    "gps": "active",
+    "sensorStatus": "warning",
+    "lastSync": "2025-11-17T12:20:00"
+  }
+]
