@@ -1,0 +1,58 @@
+[
+  {
+    "alertId": "AL-501",
+    "trackId": "TR-101",
+    "time": "2025-11-17T12:40:00",
+    "severity": "critical",
+    "reason": "Ultrasonic dip below threshold - Potential crack detected",
+    "status": "Unresolved"
+  },
+  {
+    "alertId": "AL-502",
+    "trackId": "TR-103",
+    "time": "2025-11-17T11:15:00",
+    "severity": "warning",
+    "reason": "Elevated vibration levels detected",
+    "status": "Under Review"
+  },
+  {
+    "alertId": "AL-503",
+    "trackId": "TR-106",
+    "time": "2025-11-17T10:22:00",
+    "severity": "warning",
+    "reason": "Ultrasonic reading approaching warning threshold",
+    "status": "Under Review"
+  },
+  {
+    "alertId": "AL-504",
+    "trackId": "TR-101",
+    "time": "2025-11-17T09:45:00",
+    "severity": "critical",
+    "reason": "Anomalous vibration pattern detected",
+    "status": "Unresolved"
+  },
+  {
+    "alertId": "AL-505",
+    "trackId": "TR-102",
+    "time": "2025-11-16T16:30:00",
+    "severity": "info",
+    "reason": "Scheduled maintenance completed",
+    "status": "Resolved"
+  },
+  {
+    "alertId": "AL-506",
+    "trackId": "TR-104",
+    "time": "2025-11-16T14:10:00",
+    "severity": "info",
+    "reason": "Routine inspection completed - All clear",
+    "status": "Resolved"
+  },
+  {
+    "alertId": "AL-507",
+    "trackId": "TR-103",
+    "time": "2025-11-16T11:05:00",
+    "severity": "warning",
+    "reason": "Device battery below 30%",
+    "status": "Resolved"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "trackId": "TR-101",
+    "location": "Chennai - Tambaram",
+    "coordinates": [12.934, 80.120],
+    "condition": "critical",
+    "ultrasonicValue": 0.42,
+    "vibrationData": [22, 24, 28, 30, 32, 29, 35, 38],
+    "lastUpdated": "2025-11-17T12:30:00"
+  },
+  {
+    "trackId": "TR-102",
+    "location": "Tambaram - Chengalpattu",
+    "coordinates": [12.930, 80.150],
+    "condition": "good",
+    "ultrasonicValue": 0.90,
+    "vibrationData": [10, 12, 14, 16, 15, 14, 13, 12],
+    "lastUpdated": "2025-11-17T12:32:00"
+  },
+  {
+    "trackId": "TR-103",
+    "location": "Chengalpattu - Melmaruvathur",
+    "coordinates": [12.692, 79.747],
+    "condition": "warning",
+    "ultrasonicValue": 0.65,
+    "vibrationData": [18, 19, 21, 22, 24, 23, 22, 21],
+    "lastUpdated": "2025-11-17T12:28:00"
+  },
+  {
+    "trackId": "TR-104",
+    "location": "Melmaruvathur - Villupuram",
+    "coordinates": [12.465, 79.492],
+    "condition": "good",
+    "ultrasonicValue": 0.88,
+    "vibrationData": [11, 13, 12, 14, 13, 15, 14, 12],
+    "lastUpdated": "2025-11-17T12:35:00"
+  },
+  {
+    "trackId": "TR-105",
+    "location": "Villupuram - Cuddalore",
+    "coordinates": [11.748, 79.771],
+    "condition": "good",
+    "ultrasonicValue": 0.92,
+    "vibrationData": [9, 10, 11, 12, 11, 10, 9, 10],
+    "lastUpdated": "2025-11-17T12:31:00"
+  },
+  {
+    "trackId": "TR-106",
+    "location": "Chennai - Avadi",
+    "coordinates": [13.115, 80.109],
+    "condition": "warning",
+    "ultrasonicValue": 0.68,
+    "vibrationData": [19, 21, 23, 25, 24, 23, 22, 20],
+    "lastUpdated": "2025-11-17T12:27:00"
+  }
+]
