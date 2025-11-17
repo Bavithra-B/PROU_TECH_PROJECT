@@ -1,10 +1,10 @@
-# 🚆 Railway Track Monitoring System
+ Railway Track Monitoring System
 
 A modern, responsive web application for real-time railway track condition monitoring and IoT device management. Built with React, TypeScript, and Tailwind CSS as part of the Prou Technology Frontend Development Assessment.
 
 Railway Monitor Dashboard
 
-## 📋 Table of Contents
+ Table of Contents
 
 - Features
 - Tech Stack
@@ -117,27 +117,8 @@ src/
 └── index.css            # Global styles & design tokens
 
 
-## 📸 Screenshots
 
-### Dashboard
-![Dashboard Overview](https://via.placeholder.com/1200x700/1e40af/ffffff?text=Dashboard+Overview)
-*Real-time statistics and track health monitoring*
-
-### Live Map
-![Interactive Track Map](https://via.placeholder.com/1200x700/1e40af/ffffff?text=Live+Track+Map)
-*Color-coded railway track visualization*
-
-### Track Details
-![Track Analysis](https://via.placeholder.com/1200x700/1e40af/ffffff?text=Track+Details+%26+Vibration+Analysis)
-*Detailed vibration analysis and sensor readings*
-
-### Alerts Management
-![Alerts Dashboard](https://via.placeholder.com/1200x700/1e40af/ffffff?text=Alerts+Management)
-*Comprehensive alert tracking and filtering*
-
-### Device Monitoring
-![Device Status](https://via.placeholder.com/1200x700/1e40af/ffffff?text=Device+Status+Monitoring)
-*IoT device health and connectivity status*
+Screenshots TRACK MONITORING DASHBOARD https://github.com/user-attachments/assets/9fa17785-308e-4602-b941-f57ee0700b38 LIVE TRACK MAP https://github.com/user-attachments/assets/99d3760c-2677-4d16-9a66-0214b1d2ce95 ALERT MANAGEMENT https://github.com/user-attachments/assets/8da91991-016f-4854-8945-79e160246f3a DEVICES STATUS https://github.com/user-attachments/assets/ba8c0f7c-8594-43fb-85a5-7895ab1f6772 SETTINGS https://github.com/user-attachments/assets/3cd72737-a1f7-4d54-972f-e3f5bed41a05
 
 Assumptions & Design Decisions
 
