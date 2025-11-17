@@ -2,33 +2,33 @@
 
 A modern, responsive web application for real-time railway track condition monitoring and IoT device management. Built with React, TypeScript, and Tailwind CSS as part of the Prou Technology Frontend Development Assessment.
 
-![Railway Monitor Dashboard](https://via.placeholder.com/1200x600/1e40af/ffffff?text=Railway+Track+Monitoring+Dashboard)
+Railway Monitor Dashboard
 
 ## 📋 Table of Contents
 
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Setup Instructions](#setup-instructions)
-- [Project Structure](#project-structure)
-- [Screenshots](#screenshots)
-- [Assumptions & Design Decisions](#assumptions--design-decisions)
-- [Bonus Features](#bonus-features)
-- [Future Enhancements](#future-enhancements)
+- Features
+- Tech Stack
+- Setup Instructions
+- Project Structure
+- Screenshot
+- Assumptions & Design Decisions
+- Bonus Features
+- Future Enhancements
 
-## ✨ Features
+ Features
 
-### Core Functionality
-- **Real-time Dashboard**: Overview of track health status, active devices, and critical alerts
-- **Interactive Live Map**: Visual representation of railway tracks with color-coded health indicators
-  - 🟢 Green: Good condition
-  - 🟡 Yellow: Warning - requires attention
-  - 🔴 Red: Critical - immediate action needed
-- **Track Details**: Comprehensive view of individual track segments with vibration analysis
-- **Alert Management**: Filterable list of all system alerts with severity levels
-- **Device Monitoring**: IoT device status including battery levels, GPS, and sensor health
-- **Settings Panel**: System configuration and user information
+ Core Functionality
+Real-time Dashboard: Overview of track health status, active devices, and critical alerts
+Interactive Live Map: Visual representation of railway tracks with color-coded health indicators
+Green: Good condition
+Yellow: Warning - requires attention
+Red: Critical - immediate action needed
+Track Details: Comprehensive view of individual track segments with vibration analysis
+Alert Management: Filterable list of all system alerts with severity levels
+Device Monitoring: IoT device status including battery levels, GPS, and sensor health
+Settings Panel: System configuration and user information
 
-### Technical Features
+ Technical Features
 - Fully responsive design (mobile, tablet, desktop)
 - Mock JSON data simulation for realistic demo
 - Interactive charts using Recharts library
@@ -37,68 +37,59 @@ A modern, responsive web application for real-time railway track condition monit
 - Modern UI components using shadcn/ui
 - Semantic color system with light/dark mode support
 
-## 🛠 Tech Stack
+ Tech Stack
 
-### Frontend Framework
-- **React 18.3.1** - Modern UI library with hooks
-- **TypeScript** - Type-safe development
-- **Vite** - Fast build tool and dev server
+ Frontend Framework
+React 18.3.1 - Modern UI library with hooks
+TypeScript - Type-safe development
+Vite - Fast build tool and dev server
 
-### Styling & UI
-- **Tailwind CSS** - Utility-first CSS framework
-- **shadcn/ui** - High-quality, accessible UI components
-- **Lucide React** - Beautiful icon library
+Styling 
+Tailwind CSS - Utility-first CSS framework
 
-### Data Visualization
-- **Recharts 3.4.1** - Composable charting library for vibration data analysis
 
-### Routing & State
-- **React Router DOM 6.30.1** - Client-side routing
-- **TanStack Query 5.83.0** - Data fetching and caching
+Data Visualization
+Recharts 3.4.1 - Composable charting library for vibration data analysis
 
-### Development Tools
-- **ESLint** - Code linting
-- **PostCSS** - CSS processing
-- **Autoprefixer** - CSS vendor prefixing
+Routing & State
+React Router DOM 6.30.1 - Client-side routing
+TanStack Query 5.83.0 - Data fetching and caching
 
-## 🚀 Setup Instructions
 
-### Prerequisites
+
+Setup Instructions
+
+Prerequisites
 - Node.js (v18 or higher)
 - npm or bun package manager
 
-### Installation
+Installation
 
-1. **Clone the repository**
-   ```bash
+1. Clone the repository
    git clone <repository-url>
-   cd railway-track-monitoring
-   ```
+   cd <folder_name>
+   
 
-2. **Install dependencies**
-   ```bash
+2. Install dependencies 
    npm install
-   ```
+  
 
-3. **Start development server**
-   ```bash
+3. Start development server
    npm run dev
-   ```
+   
    The application will be available at `http://localhost:8080`
 
-4. **Build for production**
-   ```bash
+4. Build for production
    npm run build
-   ```
+   
 
-5. **Preview production build**
-   ```bash
+5. Preview production build
    npm run preview
-   ```
 
-## 📁 Project Structure
 
-```
+ Project Structure
+
+
 src/
 ├── components/           # Reusable UI components
 │   ├── ui/              # shadcn/ui components
@@ -124,7 +115,7 @@ src/
 ├── App.tsx              # Main application component
 ├── main.tsx             # Application entry point
 └── index.css            # Global styles & design tokens
-```
+
 
 ## 📸 Screenshots
 
@@ -148,77 +139,56 @@ src/
 ![Device Status](https://via.placeholder.com/1200x700/1e40af/ffffff?text=Device+Status+Monitoring)
 *IoT device health and connectivity status*
 
-## 💡 Assumptions & Design Decisions
+Assumptions & Design Decisions
 
-### Data Simulation
+ Data Simulation
 - Used mock JSON files to simulate real-time IoT sensor data
 - Vibration data represented as array of measurements over time
 - GPS coordinates use Chennai, India region as reference
 
-### UI/UX Choices
+UI/UX Choices
 - Implemented semantic color system for consistent theming
 - Status indicators (green/yellow/red) follow railway industry standards
 - Sidebar navigation for easy access to all features
 - Card-based layout for better information hierarchy
 
-### Technical Decisions
+ Technical Decisions
 - TypeScript for type safety and better developer experience
 - Component-based architecture for reusability
 - Responsive design mobile-first approach
 - SVG-based map for lightweight, scalable visualization
 
-## 🎁 Bonus Features Implemented
+Bonus Features Implemented
 
-1. **Comprehensive Design System**
+1. Comprehensive Design System
    - Custom color palette with semantic tokens
    - Consistent spacing and typography
    - Dark mode ready (tokens defined)
 
-2. **Interactive Visualizations**
+2. Interactive Visualizations
    - Dynamic vibration charts
    - Hover tooltips for detailed information
    - Clickable track segments on map
 
-3. **Advanced Filtering**
+3. Advanced Filtering
    - Alert filtering by severity and status
    - Search functionality (UI ready)
    - Date range selection (UI ready)
 
-4. **Professional Documentation**
+4. Professional Documentation
    - Well-commented code
    - Type definitions for all data structures
    - Comprehensive README
 
-## 🔮 Future Enhancements
+ Future Enhancements
 
-- **Real-time Data Integration**: Connect to actual IoT devices via WebSocket
-- **Authentication**: User login and role-based access control
-- **Export Reports**: Generate PDF reports of track conditions
-- **Notifications**: Push notifications for critical alerts
-- **Analytics Dashboard**: Historical data trends and predictive maintenance
-- **Map Integration**: Google Maps or Mapbox for real geographic visualization
-- **Mobile App**: React Native version for field technicians
+Real-time Data Integration: Connect to actual IoT devices via WebSocket
+Authentication: User login and role-based access control
+Export Reports: Generate PDF reports of track conditions
+Notifications: Push notifications for critical alerts
+Analytics Dashboard: Historical data trends and predictive maintenance
+Map Integration: Google Maps or Mapbox for real geographic visualization
+Mobile App: React Native version for field technicians
 
-## 📝 Notes for Evaluators
 
-- **Code Quality**: Followed React best practices with TypeScript
-- **Component Reusability**: All UI elements are modular and reusable
-- **Responsive Design**: Tested on multiple screen sizes
-- **Performance**: Optimized with lazy loading and efficient rendering
-- **Accessibility**: Semantic HTML and ARIA labels where applicable
 
-## 👨‍💻 Development
-
-This project was developed as part of the **Prou Technology Frontend Development Assessment** (Track 1).
-
-**Submission Date**: [Add submission date]  
-**Developer**: [Your Name]  
-**Contact**: [Your Email]
-
-## 📄 License
-
-This project is submitted as part of a technical assessment and is not licensed for public use.
-
----
-
-**Built with ❤️ using React, TypeScript, and Tailwind CSS**
